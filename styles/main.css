@@ -1,1 +1,64 @@
-/*To be initialised once main.html is ready*/
+body {
+    margin: 0;
+    padding: 0;
+}
+
+div.header {
+    width: 100%;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('../images/corporate.jpg');
+    background-position: left;
+    color: white;
+}
+
+div.content {
+    display: flex;
+    height: 980px;
+}
+
+div.menu {
+    flex: 1;
+    background-image: url('../images/office.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+div.body {
+    flex: 8;
+    
+
+}
+
+div.body p {
+    margin-left: 50%;
+
+}
+
+div.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button {
+    width: 50px;
+    margin: 15px;
+
+    border-radius: 10px;
+
+    /* To make text in button centered*/
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    width: 100px;
+    margin: 50px;
+    border-radius: 50%;
+}
+
