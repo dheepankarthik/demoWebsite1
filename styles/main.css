@@ -16,9 +16,17 @@ div.header {
     background-position: left;
     
     color: white;
+
 }
 
-div.header.loaded {
+div.header p.headerText {
+    opacity: 0;
+    transform: translateX(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+
+}
+
+div.header p.headerText.loaded {
     opacity: 1;
     transform: translateY(0);
 }

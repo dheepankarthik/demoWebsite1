@@ -12,3 +12,6 @@ const loadPage2 = () => {
 const loadPage3 = () => {
     iframe.src = "pages/page3.html"
 }
+
+// Header Transitions
+window.addEventListener("load", () => {document.querySelector("div.header p.headerText").classList.add("loaded");})
