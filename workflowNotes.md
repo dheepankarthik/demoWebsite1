@@ -8,9 +8,11 @@
 
 ## File structure
 /images
-    image1.jpg
-    image2.jpg (Unused for now, may be used in future)
-    image3.jpg (Unused for now, may be used in future)
+    <ul>
+    <li>image1.jpg</li>
+    <li>image2.jpg (Unused for now, may be used in future)</li>
+    <li>image3.jpg (Unused for now, may be used in future)</li>\
+    </ul>
 
 /pages
     page1.html

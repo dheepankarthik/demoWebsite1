@@ -5,14 +5,22 @@ body {
 
 div.header {
     width: 100%;
-    height: 100px;
+    height: 200px;
     box-sizing: border-box;
+    
     display: flex;
     align-items: center;
     justify-content: center;
+    
     background-image: url('../images/corporate.jpg');
     background-position: left;
+    
     color: white;
+}
+
+div.header.loaded {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 div.content {
@@ -33,20 +41,27 @@ div.body {
 
 }
 
-div.body p {
-    margin-left: 50%;
-
-}
-
 div.menu {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
+div.body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url("https://www.azumuta.com/wp-content/uploads/2024/05/petrochemical-industry-with-twilight-sky-2-1536x1024-1.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
 button {
-    width: 50px;
+    width: 100px;
     margin: 15px;
+    padding: 15px;
 
     border-radius: 10px;
 
@@ -60,5 +75,13 @@ img {
     width: 100px;
     margin: 50px;
     border-radius: 50%;
+}
+
+
+iframe {
+    width: 1536px;
+    height: 864px;
+    margin: 15px;
+    
 }
 
